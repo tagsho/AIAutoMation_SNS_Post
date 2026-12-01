@@ -8621,21 +8621,25 @@
       "id": "side_hustle-202612011520-sns-funnel-e9e35b",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-01T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "sns_funnel",
       "generated_at": "2026-11-23T21:40:24.540Z",
-      "text": "Threadsは短い文章で温度を作りやすい。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n小さく試して、反応がある場所に寄せる。"
+      "text": "Threadsは短い文章で温度を作りやすい。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n小さく試して、反応がある場所に寄せる。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Tuesday, 01-Dec-26 11:59:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AVnOj5O9Y8ld2ODKf3Qi62J\"}}",
+      "failed_at": "2026-12-01T19:59:57.203Z"
     },
     {
       "id": "side_hustle-202612012150-rakuten-workstyle-9a56e1",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-01T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-11-23T21:40:24.540Z",
-      "text": "楽天アフィリで扱いやすいのは、生活の悩みと商品がすぐつながるジャンル。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\nまずは1ジャンル、1記事、1投稿で反応を見る。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "楽天アフィリで扱いやすいのは、生活の悩みと商品がすぐつながるジャンル。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\nまずは1ジャンル、1記事、1投稿で反応を見る。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Tuesday, 01-Dec-26 11:59:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aafg-ODJmMrm2Xv8f_sFPWf\"}}",
+      "failed_at": "2026-12-01T19:59:57.284Z"
     },
     {
       "id": "side_hustle-202612020750-adult-adjacent-safe-9522d4",
@@ -8848,6 +8852,36 @@
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-01T02:49:43.569Z",
       "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\nこの距離感を作れる人が強い。\n\n売る前に、選ばれる理由を作る。"
+    },
+    {
+      "id": "side_hustle-202612090750-adult-adjacent-safe-c711eb",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-09T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "adult_adjacent_safe",
+      "generated_at": "2026-12-01T19:59:55.637Z",
+      "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\nこの距離感を作れる人が強い。\n\n先に出口を決めると、投稿の迷いが減る。"
+    },
+    {
+      "id": "side_hustle-202612091520-beginner-mistake-f69ef1",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-09T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-01T19:59:55.638Z",
+      "text": "教材を読むだけで満足すると、収益は動かない。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n先に出口を決める。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202612092150-market-selection-4cd195",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-09T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "market_selection",
+      "generated_at": "2026-12-01T19:59:55.638Z",
+      "text": "低単価案件を積み上げるほど、時間だけが削られることがある。\n\n誰のどんな悩みに刺すか、最後に何へ流すかまで決めている。\n\n先に市場を選ぶと、努力の空振りが減る。\n\n小さく試して、反応がある場所に寄せる。"
     }
   ]
 }
