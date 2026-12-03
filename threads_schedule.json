@@ -8681,31 +8681,37 @@
       "id": "side_hustle-202612030750-high-ticket-db81db",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-03T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "high_ticket",
       "generated_at": "2026-11-25T19:10:58.732Z",
-      "text": "安い商品ほど勢いで売れることがある。\n\nその代わり、雑な煽りでは売れにくい。\n\n投稿は売り込みより、判断材料を渡す場所。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "安い商品ほど勢いで売れることがある。\n\nその代わり、雑な煽りでは売れにくい。\n\n投稿は売り込みより、判断材料を渡す場所。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 03-Dec-26 09:40:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A_1OyekuEF1f1OQWdKQd4G3\"}}",
+      "failed_at": "2026-12-03T17:40:20.630Z"
     },
     {
       "id": "side_hustle-202612031520-sns-funnel-9610e0",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-03T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "sns_funnel",
       "generated_at": "2026-11-25T19:10:58.732Z",
-      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\n投稿で興味を作って、プロフィールで整理して、リンク先で選ばせる。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n売る前に、選ばれる理由を作る。"
+      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\n投稿で興味を作って、プロフィールで整理して、リンク先で選ばせる。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 03-Dec-26 09:40:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2DLok8D8dCkHGnNBTMtadh\"}}",
+      "failed_at": "2026-12-03T17:40:20.734Z"
     },
     {
       "id": "side_hustle-202612032150-rakuten-workstyle-2d74be",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-03T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-11-25T19:10:58.732Z",
-      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\nリンクを貼る前に、なぜ見るべきかを作る。\n\n売る前に、選ばれる理由を作る。"
+      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\nリンクを貼る前に、なぜ見るべきかを作る。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 03-Dec-26 09:40:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Aqa6e_rk3Zpxad8ibcoAwFC\"}}",
+      "failed_at": "2026-12-03T17:40:20.859Z"
     },
     {
       "id": "side_hustle-202612040750-adult-adjacent-safe-fb73d0",
@@ -8918,6 +8924,36 @@
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-02T15:56:49.860Z",
       "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\nこの距離感を作れる人が強い。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202612110750-sns-funnel-0f7d70",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-11T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "sns_funnel",
+      "generated_at": "2026-12-03T17:40:19.619Z",
+      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\n投稿で興味を作って、プロフィールで整理して、リンク先で選ばせる。\n\nいきなり売るより、迷わず選べる状態を作る。\n\n先に出口を決めると、投稿の迷いが減る。"
+    },
+    {
+      "id": "side_hustle-202612111520-rakuten-workstyle-60a135",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-11T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "rakuten_workstyle",
+      "generated_at": "2026-12-03T17:40:19.620Z",
+      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n先に出口を決めると、投稿の迷いが減る。"
+    },
+    {
+      "id": "side_hustle-202612112150-adult-adjacent-safe-8d196f",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-11T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "adult_adjacent_safe",
+      "generated_at": "2026-12-03T17:40:19.620Z",
+      "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n攻めるなら、先に守る線を決める。\n\n先に出口を決めると、投稿の迷いが減る。"
     }
   ]
 }
