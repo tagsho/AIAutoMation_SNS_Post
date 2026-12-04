@@ -8717,22 +8717,26 @@
       "id": "side_hustle-202612040750-adult-adjacent-safe-fb73d0",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-04T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-11-26T19:53:18.132Z",
-      "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Friday, 04-Dec-26 01:16:59 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Af_9lO1WnN0Gl-7IA29glbw\"}}",
+      "failed_at": "2026-12-04T09:17:00.051Z"
     },
     {
       "id": "side_hustle-202612041520-market-selection-8f3910",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-04T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-11-26T19:53:18.132Z",
       "text": "副業で最初に見るべきなのは、作業量より市場の強さ。\n\n同じ1投稿でも、欲求が強い場所と弱い場所では反応が変わる。\n\n同じ話でも、悩み・比較・手順のどこから入るかで読まれ方は変わる。\n\n売る前に、読む理由を作る。",
-      "diversified_at": "2026-11-26T19:53:18.304Z"
+      "diversified_at": "2026-11-26T19:53:18.304Z",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Friday, 04-Dec-26 01:17:00 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AB7Wnupnz4O-frCh0M71bVr\"}}",
+      "failed_at": "2026-12-04T09:17:00.139Z"
     },
     {
       "id": "side_hustle-202612042150-high-ticket-f7a9e3",
