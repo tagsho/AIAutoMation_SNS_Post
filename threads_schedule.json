@@ -8803,21 +8803,25 @@
       "id": "side_hustle-202612061520-rakuten-workstyle-70b4ed",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-06T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-11-28T18:26:51.456Z",
-      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n肩こり、机の狭さ、集中しにくさ。こういう悩みは、商品紹介に自然につなげやすい。\n\nリンクを貼る前に、なぜ見るべきかを作る。\n\nリンクを貼る前に、読む理由を作る。"
+      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n肩こり、机の狭さ、集中しにくさ。こういう悩みは、商品紹介に自然につなげやすい。\n\nリンクを貼る前に、なぜ見るべきかを作る。\n\nリンクを貼る前に、読む理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Sunday, 06-Dec-26 05:19:37 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4DXiVTSTc33i2pabQiHY6C\"}}",
+      "failed_at": "2026-12-06T13:19:37.765Z"
     },
     {
       "id": "side_hustle-202612062150-adult-adjacent-safe-ae1a6d",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-06T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-11-28T18:26:51.456Z",
-      "text": "需要が強いジャンルほど、雑に扱うとアカウントが短命になる。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n攻めるなら、先に守る線を決める。\n\n先に出口を決めると、投稿の迷いが減る。"
+      "text": "需要が強いジャンルほど、雑に扱うとアカウントが短命になる。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n攻めるなら、先に守る線を決める。\n\n先に出口を決めると、投稿の迷いが減る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Sunday, 06-Dec-26 05:19:37 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADKbn6aDGpLjUTj0M329Vbp\"}}",
+      "failed_at": "2026-12-06T13:19:37.832Z"
     },
     {
       "id": "side_hustle-202612070750-adult-adjacent-safe-032dc3",
