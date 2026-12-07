@@ -8839,11 +8839,13 @@
       "id": "side_hustle-202612071520-beginner-mistake-71fa2f",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-07T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "beginner_mistake",
       "generated_at": "2026-11-29T21:22:55.686Z",
-      "text": "教材を読むだけで満足すると、収益は動かない。\n\n誰に何を売るかが曖昧だと、伸びた投稿も収益に変わりにくい。\n\n先に出口を決める。\n\n売る前に、選ばれる理由を作る。"
+      "text": "教材を読むだけで満足すると、収益は動かない。\n\n誰に何を売るかが曖昧だと、伸びた投稿も収益に変わりにくい。\n\n先に出口を決める。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Monday, 07-Dec-26 04:05:13 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Azu7d-dGVyqu26xl6jYbhzy\"}}",
+      "failed_at": "2026-12-07T12:05:13.142Z"
     },
     {
       "id": "side_hustle-202612072150-ai-workflow-c17f36",
