@@ -8851,21 +8851,25 @@
       "id": "side_hustle-202612072150-ai-workflow-c17f36",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-07T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "ai_workflow",
       "generated_at": "2026-11-29T21:22:55.686Z",
-      "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n売る前に、選ばれる理由を作る。"
+      "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Monday, 07-Dec-26 17:53:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A2tqIbURWAtMQulFAyQTN3Q\"}}",
+      "failed_at": "2026-12-08T01:53:27.112Z"
     },
     {
       "id": "side_hustle-202612080750-high-ticket-e2e342",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-08T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "high_ticket",
       "generated_at": "2026-12-01T02:49:43.569Z",
-      "text": "安い商品ほど勢いで売れることがある。\n\n高い商品ほど、なぜ今それを見るべきかの理由が必要になる。\n\n自分の時間単価から逆算したほうがいい。\n\nリンクを貼る前に、読む理由を作る。"
+      "text": "安い商品ほど勢いで売れることがある。\n\n高い商品ほど、なぜ今それを見るべきかの理由が必要になる。\n\n自分の時間単価から逆算したほうがいい。\n\nリンクを貼る前に、読む理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Monday, 07-Dec-26 17:53:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Avu5yvgzZQ6UvPGRzqBeo7d\"}}",
+      "failed_at": "2026-12-08T01:53:27.190Z"
     },
     {
       "id": "side_hustle-202612081520-sns-funnel-bdc0f1",
@@ -9067,6 +9071,36 @@
       "pillar": "high_ticket",
       "generated_at": "2026-12-06T21:23:08.908Z",
       "text": "1件100円の案件を100件取るのと、1件1万円の案件を1件取るのは別ゲーム。\n\n初心者ほど、どちらを選ぶかで作業量が変わる。\n\n自分の時間単価から逆算したほうがいい。\n\n先に出口を決めると、投稿の迷いが減る。"
+    },
+    {
+      "id": "side_hustle-202612150750-high-ticket-6cb14f",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-15T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "high_ticket",
+      "generated_at": "2026-12-08T01:53:26.524Z",
+      "text": "安い商品ほど勢いで売れることがある。\n\n高い商品ほど、なぜ今それを見るべきかの理由が必要になる。\n\n投稿は売り込みより、判断材料を渡す場所。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202612151520-sns-funnel-a4ea04",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-15T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "sns_funnel",
+      "generated_at": "2026-12-08T01:53:26.525Z",
+      "text": "Threadsは短い文章で温度を作りやすい。\n\nこの3つを分けるだけで、同じ案件でも見え方が変わる。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202612152150-beginner-mistake-2cc4d0",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-15T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-08T01:53:26.525Z",
+      "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n小さく使って初めて元が取れる。\n\n売る前に、選ばれる理由を作る。"
     }
   ]
 }
