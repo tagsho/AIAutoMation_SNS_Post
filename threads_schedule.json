@@ -9007,21 +9007,25 @@
       "id": "side_hustle-202612120750-high-ticket-8c975e",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-12T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "high_ticket",
       "generated_at": "2026-12-04T18:10:31.416Z",
-      "text": "1件100円の案件を100件取るのと、1件1万円の案件を1件取るのは別ゲーム。\n\n高い商品ほど、なぜ今それを見るべきかの理由が必要になる。\n\n悩みを整理して、比較して、納得してもらう導線がいる。\n\nリンクを貼る前に、読む理由を作る。"
+      "text": "1件100円の案件を100件取るのと、1件1万円の案件を1件取るのは別ゲーム。\n\n高い商品ほど、なぜ今それを見るべきかの理由が必要になる。\n\n悩みを整理して、比較して、納得してもらう導線がいる。\n\nリンクを貼る前に、読む理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 12-Dec-26 02:37:26 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ai5UvH8sSq_4apia_v0gkTb\"}}",
+      "failed_at": "2026-12-12T10:37:26.957Z"
     },
     {
       "id": "side_hustle-202612121520-rakuten-workstyle-09c29e",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-12T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-12-04T18:10:31.416Z",
-      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 12-Dec-26 02:37:26 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AWoWNeVOTti1cQFW74R4sSz\"}}",
+      "failed_at": "2026-12-12T10:37:27.007Z"
     },
     {
       "id": "side_hustle-202612122150-adult-adjacent-safe-1ccab9",
