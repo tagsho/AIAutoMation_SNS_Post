@@ -9031,21 +9031,25 @@
       "id": "side_hustle-202612122150-adult-adjacent-safe-1ccab9",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-12T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-04T18:10:31.416Z",
-      "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\n表では市場設計、リンク先で適性確認、最終商品で詳細。\n\n攻めるなら、先に守る線を決める。\n\n先に出口を決めると、投稿の迷いが減る。"
+      "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\n表では市場設計、リンク先で適性確認、最終商品で詳細。\n\n攻めるなら、先に守る線を決める。\n\n先に出口を決めると、投稿の迷いが減る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 12-Dec-26 18:17:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A5XsQZi0LXJ5WwOfVb8k4ew\"}}",
+      "failed_at": "2026-12-13T02:17:12.957Z"
     },
     {
       "id": "side_hustle-202612130750-rakuten-workstyle-02e150",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-13T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-12-05T17:29:11.064Z",
-      "text": "楽天アフィリで扱いやすいのは、生活の悩みと商品がすぐつながるジャンル。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "楽天アフィリで扱いやすいのは、生活の悩みと商品がすぐつながるジャンル。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 12-Dec-26 18:17:13 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A6UcgUD0VBgzubt_FWLyuK1\"}}",
+      "failed_at": "2026-12-13T02:17:13.035Z"
     },
     {
       "id": "side_hustle-202612131520-adult-adjacent-safe-17d4fa",
@@ -9247,6 +9251,36 @@
       "pillar": "ai_workflow",
       "generated_at": "2026-12-11T20:19:04.235Z",
       "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202612200750-sns-funnel-afae5d",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-20T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "sns_funnel",
+      "generated_at": "2026-12-13T02:17:12.188Z",
+      "text": "投稿は入口、固定投稿は説明、リンク先は比較。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202612201520-rakuten-workstyle-765dc4",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-20T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "rakuten_workstyle",
+      "generated_at": "2026-12-13T02:17:12.188Z",
+      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n売る前に、選ばれる理由を作る。"
+    },
+    {
+      "id": "side_hustle-202612202150-beginner-mistake-09e4da",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-20T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-13T02:17:12.188Z",
+      "text": "教材を読むだけで満足すると、収益は動かない。\n\n雑に始めるのではなく、小さく試す。\n\n先に出口を決める。\n\n売る前に、選ばれる理由を作る。"
     }
   ]
 }
