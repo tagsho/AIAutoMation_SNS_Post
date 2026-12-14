@@ -9079,22 +9079,26 @@
       "id": "side_hustle-202612140750-beginner-mistake-d991e6",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-14T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "beginner_mistake",
       "generated_at": "2026-12-06T21:23:08.907Z",
-      "text": "副業で完璧な準備を待つと、だいたい始まらない。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n小さく使って初めて元が取れる。\n\n売る前に、選ばれる理由を作る。"
+      "text": "副業で完璧な準備を待つと、だいたい始まらない。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n小さく使って初めて元が取れる。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Sunday, 13-Dec-26 22:34:06 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AeyiWmWMTj-pIYMD_OzNUno\"}}",
+      "failed_at": "2026-12-14T06:34:06.554Z"
     },
     {
       "id": "side_hustle-202612141520-market-selection-3a6c25",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-14T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-06T21:23:08.908Z",
       "text": "稼げる人は、投稿文だけを見ていない。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n毎回同じ結論に見えるなら、先に読者の悩みを変える。\n\n作業量より、導線のズレを減らす。",
-      "diversified_at": "2026-12-06T21:23:09.270Z"
+      "diversified_at": "2026-12-06T21:23:09.270Z",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Sunday, 13-Dec-26 22:34:06 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AZ2Ga08TRojzpEybf0vU3lD\"}}",
+      "failed_at": "2026-12-14T06:34:06.594Z"
     },
     {
       "id": "side_hustle-202612142150-high-ticket-2a8016",
