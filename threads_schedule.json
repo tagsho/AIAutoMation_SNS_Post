@@ -9152,21 +9152,25 @@
       "id": "side_hustle-202612160750-rakuten-workstyle-fb0552",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-16T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-12-08T23:40:11.332Z",
-      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\nまずは1ジャンル、1記事、1投稿で反応を見る。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\nまずは1ジャンル、1記事、1投稿で反応を見る。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Wednesday, 16-Dec-26 01:48:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AIrrukorsXI5icw01wltIjN\"}}",
+      "failed_at": "2026-12-16T09:48:18.043Z"
     },
     {
       "id": "side_hustle-202612161520-adult-adjacent-safe-2d3a6b",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-16T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-08T23:40:11.332Z",
-      "text": "男性向け市場は需要が強い。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n売る前に、選ばれる理由を作る。"
+      "text": "男性向け市場は需要が強い。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Wednesday, 16-Dec-26 01:48:18 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ar3ocPeOvZOuWTJ6DJSRi2T\"}}",
+      "failed_at": "2026-12-16T09:48:18.100Z"
     },
     {
       "id": "side_hustle-202612162150-beginner-mistake-48c23a",
