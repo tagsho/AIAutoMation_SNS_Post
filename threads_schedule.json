@@ -9200,11 +9200,13 @@
       "id": "side_hustle-202612171520-market-selection-7db82d",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-17T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-09T22:48:25.923Z",
-      "text": "稼げる人は、投稿文だけを見ていない。\n\n誰のどんな悩みに刺すか、最後に何へ流すかまで決めている。\n\n先に市場を選ぶと、努力の空振りが減る。\n\nリンクを貼る前に、読む理由を作る。"
+      "text": "稼げる人は、投稿文だけを見ていない。\n\n誰のどんな悩みに刺すか、最後に何へ流すかまで決めている。\n\n先に市場を選ぶと、努力の空振りが減る。\n\nリンクを貼る前に、読む理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Wednesday, 16-Dec-26 23:11:17 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ai5HVki7RfIprB8FYtG3RNH\"}}",
+      "failed_at": "2026-12-17T07:11:17.628Z"
     },
     {
       "id": "side_hustle-202612172150-ai-workflow-cc6222",
