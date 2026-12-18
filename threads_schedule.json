@@ -9465,6 +9465,36 @@
       "pillar": "sns_funnel",
       "generated_at": "2026-12-17T19:09:06.316Z",
       "text": "投稿は入口、固定投稿は説明、リンク先は比較。\n\nこの3つを分けるだけで、同じ案件でも見え方が変わる。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n作業量より、設計のズレを減らすほうが先。"
+    },
+    {
+      "id": "side_hustle-202612260750-beginner-mistake-877a5e",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-26T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-18T18:50:12.881Z",
+      "text": "副業で完璧な準備を待つと、だいたい始まらない。\n\n雑に始めるのではなく、小さく試す。\n\n先に出口を決める。\n\n作業量より、設計のズレを減らすほうが先。"
+    },
+    {
+      "id": "side_hustle-202612261520-ai-workflow-710e72",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-26T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "ai_workflow",
+      "generated_at": "2026-12-18T18:50:12.882Z",
+      "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿案、導線案、比較表、改善案を速く出せる。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n先に出口を決めると、投稿の迷いが減る。"
+    },
+    {
+      "id": "side_hustle-202612262150-sns-funnel-24e542",
+      "account_id": "side_hustle",
+      "scheduled_at": "2026-12-26T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "sns_funnel",
+      "generated_at": "2026-12-18T18:50:12.882Z",
+      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\n作業量より、設計のズレを減らすほうが先。"
     }
   ]
 }
