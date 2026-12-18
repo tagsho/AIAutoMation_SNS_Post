@@ -9236,11 +9236,13 @@
       "id": "side_hustle-202612181520-beginner-mistake-09f71c",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-18T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "beginner_mistake",
       "generated_at": "2026-12-11T03:56:59.785Z",
-      "text": "副業で完璧な準備を待つと、だいたい始まらない。\n\n誰に何を売るかが曖昧だと、伸びた投稿も収益に変わりにくい。\n\n小さく使って初めて元が取れる。\n\n先に出口を決めると、投稿の迷いが減る。"
+      "text": "副業で完璧な準備を待つと、だいたい始まらない。\n\n誰に何を売るかが曖昧だと、伸びた投稿も収益に変わりにくい。\n\n小さく使って初めて元が取れる。\n\n先に出口を決めると、投稿の迷いが減る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 17-Dec-26 23:24:35 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AYwaBaQX4lGYHhWzHdYVOpg\"}}",
+      "failed_at": "2026-12-18T07:24:35.702Z"
     },
     {
       "id": "side_hustle-202612182150-market-selection-3eca6d",
