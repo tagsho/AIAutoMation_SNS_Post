@@ -9284,11 +9284,13 @@
       "id": "side_hustle-202612192150-ai-workflow-6d07ef",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-19T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "ai_workflow",
       "generated_at": "2026-12-11T20:19:04.235Z",
-      "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n小さく試して、反応がある場所に寄せる。"
+      "text": "自動化で最初に楽にするのは、収益ではなく継続。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n小さく試して、反応がある場所に寄せる。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 19-Dec-26 04:51:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"Ak13t-4RT8qvRwaBnkCRcuW\"}}",
+      "failed_at": "2026-12-19T12:51:28.021Z"
     },
     {
       "id": "side_hustle-202612200750-sns-funnel-afae5d",
