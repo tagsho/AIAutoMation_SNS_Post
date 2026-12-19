@@ -9296,11 +9296,13 @@
       "id": "side_hustle-202612200750-sns-funnel-afae5d",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-20T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "sns_funnel",
       "generated_at": "2026-12-13T02:17:12.188Z",
-      "text": "投稿は入口、固定投稿は説明、リンク先は比較。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\nリンクを貼る前に、読む理由を作る。"
+      "text": "投稿は入口、固定投稿は説明、リンク先は比較。\n\nでもリンクを毎回貼ると、読まれる前に広告っぽく見える。\n\n普段は考え方、たまに導線くらいがちょうどいい。\n\nリンクを貼る前に、読む理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 19-Dec-26 15:13:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEE_SCUxokkUWyii0QgHlqG\"}}",
+      "failed_at": "2026-12-19T23:13:20.563Z"
     },
     {
       "id": "side_hustle-202612201520-rakuten-workstyle-765dc4",
