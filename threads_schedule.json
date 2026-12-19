@@ -9260,11 +9260,13 @@
       "id": "side_hustle-202612190750-market-selection-c03e67",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-19T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-11T20:19:04.235Z",
-      "text": "副業で最初に見るべきなのは、作業量より市場の強さ。\n\n誰のどんな悩みに刺すか、最後に何へ流すかまで決めている。\n\n量を増やす前に、単価と需要を見る。\n\n先に出口を決めると、投稿の迷いが減る。"
+      "text": "副業で最初に見るべきなのは、作業量より市場の強さ。\n\n誰のどんな悩みに刺すか、最後に何へ流すかまで決めている。\n\n量を増やす前に、単価と需要を見る。\n\n先に出口を決めると、投稿の迷いが減る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Friday, 18-Dec-26 17:39:27 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AxsYOqNoo8yjDECtNTA4CKr\"}}",
+      "failed_at": "2026-12-19T01:39:27.319Z"
     },
     {
       "id": "side_hustle-202612191520-high-ticket-da5a6b",
