@@ -9308,11 +9308,13 @@
       "id": "side_hustle-202612201520-rakuten-workstyle-765dc4",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-20T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "rakuten_workstyle",
       "generated_at": "2026-12-13T02:17:12.188Z",
-      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n売る前に、選ばれる理由を作る。"
+      "text": "在宅で作業する人ほど、椅子と机まわりの小さなストレスを甘く見ないほうがいい。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Saturday, 19-Dec-26 23:12:57 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AlBw6XEOpXmDxEHc_9hufH6\"}}",
+      "failed_at": "2026-12-20T07:12:57.974Z"
     },
     {
       "id": "side_hustle-202612202150-beginner-mistake-09e4da",
