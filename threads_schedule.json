@@ -9416,11 +9416,13 @@
       "id": "side_hustle-202612231520-ai-workflow-f489f4",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-23T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "ai_workflow",
       "generated_at": "2026-12-15T22:05:55.919Z",
-      "text": "AI副業で大事なのは、AIに丸投げすることではない。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n売る前に、選ばれる理由を作る。"
+      "text": "AI副業で大事なのは、AIに丸投げすることではない。\n\n投稿を考える、保存する、予約する。この詰まりを減らす。\n\n市場選びまで外すと、量だけ増えても伸びにくい。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Tuesday, 22-Dec-26 23:50:50 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"APip9RMPPAboyCkfcFZgyxk\"}}",
+      "failed_at": "2026-12-23T07:50:50.485Z"
     },
     {
       "id": "side_hustle-202612232150-adult-adjacent-safe-5bcd36",
