@@ -9440,11 +9440,13 @@
       "id": "side_hustle-202612240750-market-selection-bfc615",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-24T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-16T19:41:39.802Z",
-      "text": "低単価案件を積み上げるほど、時間だけが削られることがある。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n量を増やす前に、単価と需要を見る。\n\n先に出口を決めると、投稿の迷いが減る。"
+      "text": "低単価案件を積み上げるほど、時間だけが削られることがある。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n量を増やす前に、単価と需要を見る。\n\n先に出口を決めると、投稿の迷いが減る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Wednesday, 23-Dec-26 16:57:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ApeaH3yPktkq540aDl7Lg9K\"}}",
+      "failed_at": "2026-12-24T00:57:48.896Z"
     },
     {
       "id": "side_hustle-202612241520-adult-adjacent-safe-3ee273",
