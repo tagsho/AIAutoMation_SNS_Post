@@ -9476,11 +9476,13 @@
       "id": "side_hustle-202612250750-adult-adjacent-safe-6e0284",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-25T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-17T19:09:06.316Z",
-      "text": "需要が強いジャンルほど、雑に扱うとアカウントが短命になる。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n小さく試して、反応がある場所に寄せる。"
+      "text": "需要が強いジャンルほど、雑に扱うとアカウントが短命になる。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n露骨に寄せるより、ルールと境界線を理解して設計するほうが長く残る。\n\n小さく試して、反応がある場所に寄せる。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 24-Dec-26 16:12:29 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ASYdTUH3tEvFzI7y4D75mHL\"}}",
+      "failed_at": "2026-12-25T00:12:29.056Z"
     },
     {
       "id": "side_hustle-202612251520-beginner-mistake-2ced1c",
