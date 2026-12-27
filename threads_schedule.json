@@ -9572,12 +9572,14 @@
       "id": "side_hustle-202612272150-market-selection-66e52b",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-27T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-19T17:22:43.127Z",
       "text": "副業で最初に見るべきなのは、作業量より市場の強さ。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n毎回同じ結論に見えるなら、先に読者の悩みを変える。\n\n売る前に、読む理由を作る。",
-      "diversified_at": "2026-12-19T17:22:43.598Z"
+      "diversified_at": "2026-12-19T17:22:43.598Z",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Sunday, 27-Dec-26 08:08:12 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AE37ufOEGmY3lXEY-oc-hew\"}}",
+      "failed_at": "2026-12-27T16:08:12.752Z"
     },
     {
       "id": "side_hustle-202612280750-market-selection-0c4467",
@@ -9789,6 +9791,36 @@
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-26T15:56:33.841Z",
       "text": "成人向けに近い市場は、ただ刺激的に書けばいいわけではない。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n攻めるなら、先に守る線を決める。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202701040750-beginner-mistake-ef391d",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-04T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-27T16:08:11.898Z",
+      "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n小さく使って初めて元が取れる。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202701041520-high-ticket-af9c7f",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-04T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "high_ticket",
+      "generated_at": "2026-12-27T16:08:11.898Z",
+      "text": "1件100円の案件を100件取るのと、1件1万円の案件を1件取るのは別ゲーム。\n\n初心者ほど、どちらを選ぶかで作業量が変わる。\n\n自分の時間単価から逆算したほうがいい。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701042150-rakuten-workstyle-e3ebf6",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-04T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "rakuten_workstyle",
+      "generated_at": "2026-12-27T16:08:11.898Z",
+      "text": "副業を続けるなら、教材より先に作業環境を整えるのも大事。\n\n在宅ワーク用品、収納、時短グッズは、売り込みより選び方を出すほうが自然。\n\nリンクを貼る前に、なぜ見るべきかを作る。\n\n作業量より、設計のズレを減らすほうが先。"
     }
   ]
 }
