@@ -9645,11 +9645,13 @@
       "id": "side_hustle-202612292150-adult-adjacent-safe-4946bb",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-29T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-21T20:20:58.166Z",
-      "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n攻めるなら、先に守る線を決める。\n\n小さく試して、反応がある場所に寄せる。"
+      "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n攻めるなら、先に守る線を決める。\n\n小さく試して、反応がある場所に寄せる。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Tuesday, 29-Dec-26 08:01:08 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ADQ8ae5IPc56I1QTPnfuMrU\"}}",
+      "failed_at": "2026-12-29T16:01:08.368Z"
     },
     {
       "id": "side_hustle-202612300750-adult-adjacent-safe-209193",
@@ -9861,6 +9863,36 @@
       "pillar": "beginner_mistake",
       "generated_at": "2026-12-28T17:00:22.574Z",
       "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n雑に始めるのではなく、小さく試す。\n\n小さく使って初めて元が取れる。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701060750-rakuten-workstyle-b381a6",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-06T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "rakuten_workstyle",
+      "generated_at": "2026-12-29T16:01:07.886Z",
+      "text": "楽天アフィリで扱いやすいのは、生活の悩みと商品がすぐつながるジャンル。\n\n商品名から入るより、まず悩みを言葉にしたほうが読まれやすい。\n\n高単価だけでなく、日常の小さな悩みから入口を作る。\n\n売る前に、選ばれる理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701061520-adult-adjacent-safe-eba879",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-06T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "adult_adjacent_safe",
+      "generated_at": "2026-12-29T16:01:07.886Z",
+      "text": "男性向け市場は需要が強い。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n攻めるなら、先に守る線を決める。\n\n売る前に、選ばれる理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701062150-beginner-mistake-e31466",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-06T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2026-12-29T16:01:07.886Z",
+      "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n1つ読んだら、投稿を3本、導線を1つ、検証を1回。\n\n小さく使って初めて元が取れる。\n\nリンクを貼る前に、読む理由を作る。"
     }
   ]
 }
