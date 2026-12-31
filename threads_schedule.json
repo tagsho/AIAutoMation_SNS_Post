@@ -9729,11 +9729,13 @@
       "id": "side_hustle-202701010750-sns-funnel-8fb3e0",
       "account_id": "side_hustle",
       "scheduled_at": "2027-01-01T07:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "sns_funnel",
       "generated_at": "2026-12-24T20:13:11.570Z",
-      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\nこの3つを分けるだけで、同じ案件でも見え方が変わる。\n\n役割を分けるほど、売り込み感は薄くなる。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "SNSアフィリは、投稿だけで完結させようとすると弱い。\n\nこの3つを分けるだけで、同じ案件でも見え方が変わる。\n\n役割を分けるほど、売り込み感は薄くなる。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 31-Dec-26 15:28:34 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A4fdPCDHTdiRfV5OAy3jbSx\"}}",
+      "failed_at": "2026-12-31T23:28:34.924Z"
     },
     {
       "id": "side_hustle-202701011520-rakuten-workstyle-633f8d",
