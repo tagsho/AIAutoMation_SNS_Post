@@ -9705,11 +9705,13 @@
       "id": "side_hustle-202612311520-adult-adjacent-safe-3a2e1b",
       "account_id": "side_hustle",
       "scheduled_at": "2026-12-31T15:20:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "adult_adjacent_safe",
       "generated_at": "2026-12-23T15:16:17.713Z",
-      "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n攻めるなら、先に守る線を決める。\n\n売る前に、選ばれる理由を作る。"
+      "text": "男性向け市場は需要が強い。\n\nただし強い市場ほど、表現と導線を間違えると危ない。\n\n攻めるなら、先に守る線を決める。\n\n売る前に、選ばれる理由を作る。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Thursday, 31-Dec-26 02:41:24 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUsGoS1v4rz6DiTWlCi-HIz\"}}",
+      "failed_at": "2026-12-31T10:41:24.468Z"
     },
     {
       "id": "side_hustle-202612312150-beginner-mistake-cd2f95",
