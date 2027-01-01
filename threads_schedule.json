@@ -9753,11 +9753,13 @@
       "id": "side_hustle-202701012150-market-selection-528c96",
       "account_id": "side_hustle",
       "scheduled_at": "2027-01-01T21:50:00",
-      "status": "scheduled",
+      "status": "failed",
       "kind": "generated_trust",
       "pillar": "market_selection",
       "generated_at": "2026-12-24T20:13:11.570Z",
-      "text": "稼げる人は、投稿文だけを見ていない。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n副業は作業より、設計で差がつく。\n\n作業量より、設計のズレを減らすほうが先。"
+      "text": "稼げる人は、投稿文だけを見ていない。\n\n少ない成約で月の数字が動く導線を先に考える。\n\n副業は作業より、設計で差がつく。\n\n作業量より、設計のズレを減らすほうが先。",
+      "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 23-Jul-26 17:01:55 PDT. The current time is Friday, 01-Jan-27 11:07:47 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AEUbeJJ2rgqtOK91lsA6cND\"}}",
+      "failed_at": "2027-01-01T19:07:47.630Z"
     },
     {
       "id": "side_hustle-202701020750-market-selection-4a3d10",
@@ -9969,6 +9971,36 @@
       "pillar": "high_ticket",
       "generated_at": "2026-12-31T18:09:49.889Z",
       "text": "高単価アフィリは、クリック数が少なくても勝てる可能性がある。\n\n初心者ほど、どちらを選ぶかで作業量が変わる。\n\n自分の時間単価から逆算したほうがいい。\n\nリンクを貼る前に、読む理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701090750-beginner-mistake-48e915",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-09T07:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2027-01-01T19:07:47.186Z",
+      "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n雑に始めるのではなく、小さく試す。\n\n先に出口を決める。\n\n小さく試して、反応がある場所に寄せる。"
+    },
+    {
+      "id": "side_hustle-202701091520-adult-adjacent-safe-4bc6e0",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-09T15:20:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "adult_adjacent_safe",
+      "generated_at": "2027-01-01T19:07:47.186Z",
+      "text": "需要が強いジャンルほど、雑に扱うとアカウントが短命になる。\n\nプラットフォームの規約、広告先の条件、投稿の見せ方を分ける。\n\n攻めるなら、先に守る線を決める。\n\n売る前に、選ばれる理由を作る。"
+    },
+    {
+      "id": "side_hustle-202701092150-beginner-mistake-e809e4",
+      "account_id": "side_hustle",
+      "scheduled_at": "2027-01-09T21:50:00",
+      "status": "scheduled",
+      "kind": "generated_trust",
+      "pillar": "beginner_mistake",
+      "generated_at": "2027-01-01T19:07:47.186Z",
+      "text": "初心者が詰まりやすいのは、案件を決める前に投稿を増やすこと。\n\n雑に始めるのではなく、小さく試す。\n\n先に出口を決める。\n\n先に出口を決めると、投稿の迷いが減る。"
     }
   ]
 }
